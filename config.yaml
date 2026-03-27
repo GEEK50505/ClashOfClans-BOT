@@ -1,0 +1,39 @@
+# FlexCoC-Bot Config - Optimized for your primary + secondary
+profile: secondary_geekymane   # Change to "primary_smoke" for the main account
+
+trophy_range: 0-400   # Low trophy for secondary test account
+attack_strategy: sneaky_goblin   # Safe for early account
+troop_comp:
+  goblin: 200
+  hero_use: false   # No heroes yet
+dead_base_only: true
+min_loot_per_attack: 50000
+
+upgrade_priority:   # For secondary: focus on basics first
+  - resource_buildings
+  - laboratory
+  - army_buildings
+  - heroes
+  - walls
+  - defenses
+
+gem_mode: aggressive   # Clear every obstacle for early gems
+obstacle_clear_interval_hours: 2   # More frequent for secondary
+obstacle_priority: all   # Clear everything
+
+collectors: auto_collect_every_loop
+training: always_keep_full
+sleep_after_attack: [60, 180]   # Shorter for testing
+humanization_level: high
+
+# Primary account override (when profile = primary_smoke)
+primary_overrides:
+  trophy_range: 800-1400
+  attack_strategy: valkyrie_earthquake
+  troop_comp:
+    valkyrie: 220
+    earthquake: 4-6
+    hero_use: true
+  gem_mode: enabled
+  obstacle_clear_interval_hours: 6
+  obstacle_priority: outer_ring_only

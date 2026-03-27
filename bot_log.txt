@@ -1,0 +1,4 @@
+2026-03-21 16:51:52,212 - Using CPU. Note: This module is much faster with a GPU.
+2026-03-21 16:52:12,983 - Screen text: geek ymane 212 2d 8h 2 g610 o00 242 join rebuild 3 attackl shop
+2026-03-21 16:56:44,106 - Using CPU. Note: This module is much faster with a GPU.
+2026-03-21 16:57:01,025 - Screen text: 2d 8h 2 610 multiplayer single plaver practice 0719 oo0 242 battle fid a match ranked battle 10 unlocks at town hall level 7 3 shop
